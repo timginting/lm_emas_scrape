@@ -35,4 +35,4 @@ GitHub Actions memperbarui data setiap Senin-Sabtu pukul 09:30 WIB. Pengguna apl
 
 ## Sumber dan catatan
 
-Data berasal dari [Logam Mulia ANTAM](https://www.logammulia.com/id/grafik-harga-emas). Gunakan secara wajar, jangan meningkatkan frekuensi pengambilan tanpa kebutuhan, dan verifikasi harga pada situs resmi sebelum mengambil keputusan transaksi.
+Data berasal dari [Logam Mulia ANTAM](https://logammulia.com/harga-emas). Gunakan secara wajar, jangan meningkatkan frekuensi pengambilan tanpa kebutuhan, dan verifikasi harga pada situs resmi sebelum mengambil keputusan transaksi.

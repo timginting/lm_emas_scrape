@@ -10,7 +10,7 @@ import streamlit as st
 
 APP_DIR = Path(__file__).resolve().parent
 DATA_FILE = APP_DIR / "data" / "harga_emas_antam.xlsx"
-SOURCE_URL = "https://www.logammulia.com/id/grafik-harga-emas"
+SOURCE_URL = "https://logammulia.com/harga-emas"
 
 DATE_COLUMN = "Tanggal"
 SELL_COLUMN = "Harga Jual ANTAM (Rp/gram)"

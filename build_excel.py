@@ -72,7 +72,7 @@ def build_workbook() -> int:
 
     metadata = workbook.create_sheet("Metadata")
     metadata.append(["Keterangan", "Nilai"])
-    metadata.append(["Sumber data", "https://www.logammulia.com/id/grafik-harga-emas"])
+    metadata.append(["Sumber data", "https://logammulia.com/harga-emas"])
     metadata.append(["Diperbarui (Asia/Jakarta)", datetime.now(JAKARTA).strftime("%Y-%m-%d %H:%M:%S %Z")])
     metadata.append(["Jumlah baris", len(by_date)])
     metadata.column_dimensions["A"].width = 30
